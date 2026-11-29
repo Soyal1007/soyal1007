@@ -1,14 +1,8 @@
 {
   "username": "Soyal1007",
   "total": 101,
-  "count_days": 371,
+  "count_days": 365,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 23rd."
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -322,10 +316,10 @@
       "tooltip": "No contributions on November 22nd."
     },
     {
-      "date": "2025-11-24",
+      "date": "2026-11-29",
       "count": 0,
       "level": 0,
-      "tooltip": "No contributions on November 24th."
+      "tooltip": "No contributions on November 29th."
     },
     {
       "date": "2025-12-01",
@@ -640,12 +634,6 @@
       "tooltip": "No contributions on November 23rd."
     },
     {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 25th."
-    },
-    {
       "date": "2025-12-02",
       "count": 0,
       "level": 0,
@@ -956,12 +944,6 @@
       "count": 0,
       "level": 0,
       "tooltip": "No contributions on November 24th."
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 26th."
     },
     {
       "date": "2025-12-03",
@@ -1276,12 +1258,6 @@
       "tooltip": "No contributions on November 25th."
     },
     {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 27th."
-    },
-    {
       "date": "2025-12-04",
       "count": 0,
       "level": 0,
@@ -1594,12 +1570,6 @@
       "tooltip": "No contributions on November 26th."
     },
     {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 28th."
-    },
-    {
       "date": "2025-12-05",
       "count": 0,
       "level": 0,
@@ -1910,12 +1880,6 @@
       "count": 0,
       "level": 0,
       "tooltip": "No contributions on November 27th."
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 29th."
     },
     {
       "date": "2025-12-06",
