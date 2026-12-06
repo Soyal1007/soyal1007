@@ -1,14 +1,8 @@
 {
   "username": "Soyal1007",
   "total": 101,
-  "count_days": 371,
+  "count_days": 365,
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on November 30th."
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -322,10 +316,10 @@
       "tooltip": "No contributions on November 29th."
     },
     {
-      "date": "2025-12-01",
+      "date": "2026-12-06",
       "count": 0,
       "level": 0,
-      "tooltip": "No contributions on December 1st."
+      "tooltip": "No contributions on December 6th."
     },
     {
       "date": "2025-12-08",
@@ -640,12 +634,6 @@
       "tooltip": "No contributions on November 30th."
     },
     {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on December 2nd."
-    },
-    {
       "date": "2025-12-09",
       "count": 0,
       "level": 0,
@@ -956,12 +944,6 @@
       "count": 0,
       "level": 0,
       "tooltip": "No contributions on December 1st."
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on December 3rd."
     },
     {
       "date": "2025-12-10",
@@ -1276,12 +1258,6 @@
       "tooltip": "No contributions on December 2nd."
     },
     {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on December 4th."
-    },
-    {
       "date": "2025-12-11",
       "count": 0,
       "level": 0,
@@ -1594,12 +1570,6 @@
       "tooltip": "No contributions on December 3rd."
     },
     {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on December 5th."
-    },
-    {
       "date": "2025-12-12",
       "count": 0,
       "level": 0,
@@ -1910,12 +1880,6 @@
       "count": 0,
       "level": 0,
       "tooltip": "No contributions on December 4th."
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0,
-      "tooltip": "No contributions on December 6th."
     },
     {
       "date": "2025-12-13",
